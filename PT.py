@@ -1,7 +1,6 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
 
-
 def schedule_fcfs(processes):
     """First Come First Served (non-preemptive)."""
     ordered = sorted(processes, key=lambda p: (p["arrival"], p["order"]))
