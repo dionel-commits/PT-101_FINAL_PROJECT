@@ -184,7 +184,7 @@ def schedule_priority(processes):
 class CPUSchedulingApp:
     def __init__(self, root):
         self.root = root
-        self.root.title("CPU Scheduling Simulator")
+        self.root.title("CPUverse")
         self.root.geometry("1120x820")
         self.root.minsize(760, 600)
         self.processes = []
@@ -239,7 +239,7 @@ class CPUSchedulingApp:
         self.page_canvas.bind_all("<Button-4>", lambda _e: self.page_canvas.yview_scroll(-3, "units"))
         self.page_canvas.bind_all("<Button-5>", lambda _e: self.page_canvas.yview_scroll(3, "units"))
 
-        ttk.Label(main, text="CPU Scheduling Simulator", style="Title.TLabel").pack(anchor="w")
+        ttk.Label(main, text="CPUverse", style="Title.TLabel").pack(anchor="w")
         ttk.Label(main, text="Add processes, choose a scheduling algorithm, then run the simulation.",
                   style="Sub.TLabel").pack(anchor="w", pady=(3, 14))
 
